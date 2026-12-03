@@ -10,8 +10,30 @@ img {
 .title {
   font-size: 36px;
   font-weight: 900;
+  margin-bottom: 32px;
 }
 
+.header-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.parent-container {
+  display: inherit;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.cont-1, .cont-2,
+.cont-3, .cont-4 {
+  display: inherit;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 200px;
+  gap: 8px;
+}
 /* do not edit this footer */
 .footer {
   position: fixed;
