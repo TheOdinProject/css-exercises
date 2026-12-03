@@ -22,7 +22,7 @@ img {
 .parent-container {
   display: inherit;
   justify-content: center;
-  gap: 2rem;
+  gap: 52px;
 }
 
 .cont-1, .cont-2,
@@ -33,6 +33,10 @@ img {
   flex-wrap: wrap;
   width: 200px;
   gap: 8px;
+}
+
+.text {
+  text-align: center;
 }
 /* do not edit this footer */
 .footer {
